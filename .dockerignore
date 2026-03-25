@@ -1,0 +1,14 @@
+.git
+.gitignore
+README.md
+.env
+.env.example
+*.test.go
+*_test.go
+test/
+tests/
+coverage.out
+coverage.html
+bin/
+*.log
+.DS_Store
